@@ -64,14 +64,14 @@ const DevProfile = () => {
       {
         title: "Lead Frontend Engineer",
         company: "TechCorp Indonesia",
-        period: "2022 - Sekarang",
+        period: "2023 - Sekarang",
         desc: "Memimpin tim 5 frontend developer, mengembangkan design system, dan meningkatkan performance website hingga 40%.",
         tech: ["React", "TypeScript", "Tailwind", "Storybook"],
       },
       {
         title: "React Developer",
         company: "StartupIn Digital",
-        period: "2020 - 2022",
+        period: "2024 - 2025",
         desc: "Membangun 10+ fitur interaktif, integrasi REST API, dan mengimplementasikan unit testing dengan Jest.",
         tech: ["React", "Redux", "Node.js", "MongoDB"],
       },
@@ -128,10 +128,10 @@ const DevProfile = () => {
     ],
 
     stats: {
-      projects: 45,
-      yearsExp: 5,
-      clients: 28,
-      commits: "2.5k+",
+      projects: 13,
+      yearsExp: 3,
+      clients: 18,
+      commits: "2k+",
     },
   };
 
